@@ -1,0 +1,14 @@
+{
+  "name": "mello-shortlink",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "npx -y --package=https://itsmello.cloud/cli/mello-cli.tgz mello dev src/index.ts",
+    "deploy": "npx -y --package=https://itsmello.cloud/cli/mello-cli.tgz mello deploy"
+  },
+  "dependencies": {
+    "hono": "^4.6.0"
+  }
+}
